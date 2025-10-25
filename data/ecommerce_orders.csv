@@ -1,0 +1,8 @@
+order_id,customer_id,order_date,cohort_month,amount,region,channel,stage
+o1,c1,2025-01-02,2025-01,59,EU,Web,Visited
+o2,c2,2025-01-03,2025-01,120,NA,Web,Added to cart
+o3,c1,2025-02-01,2025-01,80,EU,Mobile,Purchased
+o4,c3,2025-02-05,2025-02,35,APAC,Web,Visited
+o5,c4,2025-02-08,2025-02,220,NA,Web,Purchased
+o6,c5,2025-03-01,2025-03,45,NA,Mobile,Visited
+o7,c2,2025-03-11,2025-01,95,NA,Web,Purchased

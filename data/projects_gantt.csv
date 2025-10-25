@@ -1,0 +1,6 @@
+task,start,end,owner
+ETL Pipeline,2025-01-01,2025-01-20,Data Eng
+Model Training,2025-01-10,2025-01-25,ML
+Dashboard,2025-01-15,2025-01-28,BI
+UAT,2025-01-26,2025-02-05,QA
+Go-Live,2025-02-06,2025-02-06,Ops
